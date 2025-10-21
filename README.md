@@ -7,5 +7,7 @@ A lot of work went into making this Asheron's Call server so I've decided it's w
 Feel free to recycle/re-use and enjoy anything you find of interest.
 
 
+Contact me if you need the database as well :) Might share it with select people.
+
 - Captain
 - General Lee
