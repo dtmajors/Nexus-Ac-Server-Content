@@ -9,5 +9,7 @@ Feel free to recycle/re-use and enjoy anything you find of interest.
 
 Contact me if you need the database as well :) Might share it with select people.
 
+Edit: Added Shard/World/Town Control DB as well full backup from 9/13/25
+
 - Captain
 - General Lee
